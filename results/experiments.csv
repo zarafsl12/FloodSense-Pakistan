@@ -1,0 +1,371 @@
+Site,Period,Model,Inputs,TN,FP,FN,TP,Threshold,Aug28
+Tarbela,2019,Persistence,Original,336,3,3,20,7960.59,-1
+Tarbela,2019,Random forest,Original,337,2,6,17,7960.59,-1
+Tarbela,2019,XGBoost,Original,338,1,6,17,7960.59,-1
+Tarbela,2019,Logistic regression,Original,338,1,5,18,7960.59,-1
+Tarbela,2019,Decision tree,Original,337,2,5,18,7960.59,-1
+Tarbela,2019,Random forest,14-day,338,1,5,18,7960.59,-1
+Tarbela,2019,XGBoost,14-day,338,1,6,17,7960.59,-1
+Tarbela,2019,Logistic regression,14-day,337,2,5,18,7960.59,-1
+Tarbela,2019,Decision tree,14-day,336,3,2,21,7960.59,-1
+Tarbela,2020,Persistence,Original,363,0,0,0,8011.172,-1
+Tarbela,2020,Random forest,Original,362,1,0,0,8011.172,-1
+Tarbela,2020,XGBoost,Original,350,13,0,0,8011.172,-1
+Tarbela,2020,Logistic regression,Original,358,5,0,0,8011.172,-1
+Tarbela,2020,Decision tree,Original,363,0,0,0,8011.172,-1
+Tarbela,2020,Random forest,14-day,358,5,0,0,8011.172,-1
+Tarbela,2020,XGBoost,14-day,358,5,0,0,8011.172,-1
+Tarbela,2020,Logistic regression,14-day,354,9,0,0,8011.172,-1
+Tarbela,2020,Decision tree,14-day,360,3,0,0,8011.172,-1
+Tarbela,2021,Persistence,Original,338,4,4,16,7662.912,-1
+Tarbela,2021,Random forest,Original,339,3,4,16,7662.912,-1
+Tarbela,2021,XGBoost,Original,339,3,3,17,7662.912,-1
+Tarbela,2021,Logistic regression,Original,341,1,8,12,7662.912,-1
+Tarbela,2021,Decision tree,Original,339,3,4,16,7662.912,-1
+Tarbela,2021,Random forest,14-day,339,3,4,16,7662.912,-1
+Tarbela,2021,XGBoost,14-day,339,3,4,16,7662.912,-1
+Tarbela,2021,Logistic regression,14-day,341,1,8,12,7662.912,-1
+Tarbela,2021,Decision tree,14-day,339,3,4,16,7662.912,-1
+Tarbela,2022,Persistence,Original,351,3,3,5,7672.62,-1
+Tarbela,2022,Random forest,Original,351,3,1,7,7672.62,-1
+Tarbela,2022,XGBoost,Original,350,4,1,7,7672.62,-1
+Tarbela,2022,Logistic regression,Original,350,4,0,8,7672.62,-1
+Tarbela,2022,Decision tree,Original,351,3,3,5,7672.62,-1
+Tarbela,2022,Random forest,14-day,349,5,0,8,7672.62,-1
+Tarbela,2022,XGBoost,14-day,348,6,0,8,7672.62,-1
+Tarbela,2022,Logistic regression,14-day,348,6,0,8,7672.62,-1
+Tarbela,2022,Decision tree,14-day,349,5,0,8,7672.62,-1
+Tarbela,2023–2025,Persistence,Original,1042,12,12,27,7531.693,0
+Tarbela,2023–2025,Random forest,Original,1044,10,10,29,7531.693,0
+Tarbela,2023–2025,XGBoost,Original,1046,8,9,30,7531.693,0
+Tarbela,2023–2025,Logistic regression,Original,1045,9,8,31,7531.693,0
+Tarbela,2023–2025,Decision tree,Original,1040,14,17,22,7531.693,0
+Tarbela,2023–2025,Random forest,14-day,1041,13,7,32,7531.693,0
+Tarbela,2023–2025,XGBoost,14-day,1037,17,9,30,7531.693,0
+Tarbela,2023–2025,Logistic regression,14-day,1040,14,10,29,7531.693,0
+Tarbela,2023–2025,Decision tree,14-day,1045,9,7,32,7531.693,0
+Chashma,2019,Persistence,Original,336,3,3,20,9615.12,-1
+Chashma,2019,Random forest,Original,339,0,14,9,9615.12,-1
+Chashma,2019,XGBoost,Original,339,0,15,8,9615.12,-1
+Chashma,2019,Logistic regression,Original,337,2,13,10,9615.12,-1
+Chashma,2019,Decision tree,Original,339,0,12,11,9615.12,-1
+Chashma,2019,Random forest,14-day,339,0,11,12,9615.12,-1
+Chashma,2019,XGBoost,14-day,339,0,14,9,9615.12,-1
+Chashma,2019,Logistic regression,14-day,338,1,7,16,9615.12,-1
+Chashma,2019,Decision tree,14-day,339,0,6,17,9615.12,-1
+Chashma,2019,Random forest,14-day + upstream,337,2,6,17,9615.12,-1
+Chashma,2019,XGBoost,14-day + upstream,339,0,14,9,9615.12,-1
+Chashma,2019,Logistic regression,14-day + upstream,338,1,5,18,9615.12,-1
+Chashma,2019,Decision tree,14-day + upstream,336,3,7,16,9615.12,-1
+Chashma,2020,Persistence,Original,363,0,0,0,9788.268,-1
+Chashma,2020,Random forest,Original,363,0,0,0,9788.268,-1
+Chashma,2020,XGBoost,Original,356,7,0,0,9788.268,-1
+Chashma,2020,Logistic regression,Original,360,3,0,0,9788.268,-1
+Chashma,2020,Decision tree,Original,363,0,0,0,9788.268,-1
+Chashma,2020,Random forest,14-day,361,2,0,0,9788.268,-1
+Chashma,2020,XGBoost,14-day,360,3,0,0,9788.268,-1
+Chashma,2020,Logistic regression,14-day,362,1,0,0,9788.268,-1
+Chashma,2020,Decision tree,14-day,353,10,0,0,9788.268,-1
+Chashma,2020,Random forest,14-day + upstream,363,0,0,0,9788.268,-1
+Chashma,2020,XGBoost,14-day + upstream,360,3,0,0,9788.268,-1
+Chashma,2020,Logistic regression,14-day + upstream,362,1,0,0,9788.268,-1
+Chashma,2020,Decision tree,14-day + upstream,353,10,0,0,9788.268,-1
+Chashma,2021,Persistence,Original,339,7,7,9,9427.669,-1
+Chashma,2021,Random forest,Original,340,6,6,10,9427.669,-1
+Chashma,2021,XGBoost,Original,340,6,7,9,9427.669,-1
+Chashma,2021,Logistic regression,Original,343,3,6,10,9427.669,-1
+Chashma,2021,Decision tree,Original,340,6,7,9,9427.669,-1
+Chashma,2021,Random forest,14-day,340,6,6,10,9427.669,-1
+Chashma,2021,XGBoost,14-day,340,6,5,11,9427.669,-1
+Chashma,2021,Logistic regression,14-day,341,5,6,10,9427.669,-1
+Chashma,2021,Decision tree,14-day,340,6,7,9,9427.669,-1
+Chashma,2021,Random forest,14-day + upstream,340,6,4,12,9427.669,-1
+Chashma,2021,XGBoost,14-day + upstream,340,6,3,13,9427.669,-1
+Chashma,2021,Logistic regression,14-day + upstream,343,3,5,11,9427.669,-1
+Chashma,2021,Decision tree,14-day + upstream,339,7,4,12,9427.669,-1
+Chashma,2022,Persistence,Original,353,3,3,3,9400.564,-1
+Chashma,2022,Random forest,Original,352,4,2,4,9400.564,-1
+Chashma,2022,XGBoost,Original,351,5,1,5,9400.564,-1
+Chashma,2022,Logistic regression,Original,353,3,2,4,9400.564,-1
+Chashma,2022,Decision tree,Original,355,1,3,3,9400.564,-1
+Chashma,2022,Random forest,14-day,349,7,0,6,9400.564,-1
+Chashma,2022,XGBoost,14-day,349,7,0,6,9400.564,-1
+Chashma,2022,Logistic regression,14-day,349,7,2,4,9400.564,-1
+Chashma,2022,Decision tree,14-day,351,5,0,6,9400.564,-1
+Chashma,2022,Random forest,14-day + upstream,349,7,0,6,9400.564,-1
+Chashma,2022,XGBoost,14-day + upstream,351,5,0,6,9400.564,-1
+Chashma,2022,Logistic regression,14-day + upstream,348,8,2,4,9400.564,-1
+Chashma,2022,Decision tree,14-day + upstream,349,7,0,6,9400.564,-1
+Chashma,2023–2025,Persistence,Original,1046,13,13,21,9160.146,0
+Chashma,2023–2025,Random forest,Original,1046,13,10,24,9160.146,0
+Chashma,2023–2025,XGBoost,Original,1046,13,9,25,9160.146,0
+Chashma,2023–2025,Logistic regression,Original,1045,14,9,25,9160.146,0
+Chashma,2023–2025,Decision tree,Original,1041,18,8,26,9160.146,0
+Chashma,2023–2025,Random forest,14-day,1041,18,8,26,9160.146,0
+Chashma,2023–2025,XGBoost,14-day,1036,23,10,24,9160.146,0
+Chashma,2023–2025,Logistic regression,14-day,1043,16,9,25,9160.146,0
+Chashma,2023–2025,Decision tree,14-day,1042,17,6,28,9160.146,0
+Chashma,2023–2025,Random forest,14-day + upstream,1046,13,7,27,9160.146,0
+Chashma,2023–2025,XGBoost,14-day + upstream,1041,18,8,26,9160.146,0
+Chashma,2023–2025,Logistic regression,14-day + upstream,1048,11,8,26,9160.146,0
+Chashma,2023–2025,Decision tree,14-day + upstream,1047,12,9,25,9160.146,0
+Taunsa,2019,Persistence,Original,336,3,3,20,9704.1,-1
+Taunsa,2019,Random forest,Original,338,1,11,12,9704.1,-1
+Taunsa,2019,XGBoost,Original,338,1,14,9,9704.1,-1
+Taunsa,2019,Logistic regression,Original,337,2,10,13,9704.1,-1
+Taunsa,2019,Decision tree,Original,338,1,11,12,9704.1,-1
+Taunsa,2019,Random forest,14-day,337,2,8,15,9704.1,-1
+Taunsa,2019,XGBoost,14-day,338,1,9,14,9704.1,-1
+Taunsa,2019,Logistic regression,14-day,337,2,11,12,9704.1,-1
+Taunsa,2019,Decision tree,14-day,338,1,11,12,9704.1,-1
+Taunsa,2019,Random forest,14-day + upstream,338,1,9,14,9704.1,-1
+Taunsa,2019,XGBoost,14-day + upstream,338,1,14,9,9704.1,-1
+Taunsa,2019,Logistic regression,14-day + upstream,338,1,9,14,9704.1,-1
+Taunsa,2019,Decision tree,14-day + upstream,338,1,7,16,9704.1,-1
+Taunsa,2020,Persistence,Original,363,0,0,0,9793.9,-1
+Taunsa,2020,Random forest,Original,361,2,0,0,9793.9,-1
+Taunsa,2020,XGBoost,Original,363,0,0,0,9793.9,-1
+Taunsa,2020,Logistic regression,Original,363,0,0,0,9793.9,-1
+Taunsa,2020,Decision tree,Original,363,0,0,0,9793.9,-1
+Taunsa,2020,Random forest,14-day,362,1,0,0,9793.9,-1
+Taunsa,2020,XGBoost,14-day,362,1,0,0,9793.9,-1
+Taunsa,2020,Logistic regression,14-day,361,2,0,0,9793.9,-1
+Taunsa,2020,Decision tree,14-day,354,9,0,0,9793.9,-1
+Taunsa,2020,Random forest,14-day + upstream,363,0,0,0,9793.9,-1
+Taunsa,2020,XGBoost,14-day + upstream,363,0,0,0,9793.9,-1
+Taunsa,2020,Logistic regression,14-day + upstream,363,0,0,0,9793.9,-1
+Taunsa,2020,Decision tree,14-day + upstream,363,0,0,0,9793.9,-1
+Taunsa,2021,Persistence,Original,339,7,7,9,9524.796,-1
+Taunsa,2021,Random forest,Original,341,5,7,9,9524.796,-1
+Taunsa,2021,XGBoost,Original,340,6,5,11,9524.796,-1
+Taunsa,2021,Logistic regression,Original,341,5,7,9,9524.796,-1
+Taunsa,2021,Decision tree,Original,341,5,7,9,9524.796,-1
+Taunsa,2021,Random forest,14-day,340,6,6,10,9524.796,-1
+Taunsa,2021,XGBoost,14-day,340,6,6,10,9524.796,-1
+Taunsa,2021,Logistic regression,14-day,341,5,6,10,9524.796,-1
+Taunsa,2021,Decision tree,14-day,341,5,7,9,9524.796,-1
+Taunsa,2021,Random forest,14-day + upstream,342,4,4,12,9524.796,-1
+Taunsa,2021,XGBoost,14-day + upstream,342,4,4,12,9524.796,-1
+Taunsa,2021,Logistic regression,14-day + upstream,343,3,4,12,9524.796,-1
+Taunsa,2021,Decision tree,14-day + upstream,343,3,5,11,9524.796,-1
+Taunsa,2022,Persistence,Original,347,5,5,5,9505.05,-1
+Taunsa,2022,Random forest,Original,346,6,6,4,9505.05,-1
+Taunsa,2022,XGBoost,Original,347,5,5,5,9505.05,-1
+Taunsa,2022,Logistic regression,Original,343,9,3,7,9505.05,-1
+Taunsa,2022,Decision tree,Original,349,3,7,3,9505.05,-1
+Taunsa,2022,Random forest,14-day,343,9,5,5,9505.05,-1
+Taunsa,2022,XGBoost,14-day,345,7,5,5,9505.05,-1
+Taunsa,2022,Logistic regression,14-day,328,24,2,8,9505.05,-1
+Taunsa,2022,Decision tree,14-day,343,9,3,7,9505.05,-1
+Taunsa,2022,Random forest,14-day + upstream,345,7,5,5,9505.05,-1
+Taunsa,2022,XGBoost,14-day + upstream,349,3,5,5,9505.05,-1
+Taunsa,2022,Logistic regression,14-day + upstream,337,15,2,8,9505.05,-1
+Taunsa,2022,Decision tree,14-day + upstream,345,7,5,5,9505.05,-1
+Taunsa,2023–2025,Persistence,Original,1049,12,12,20,9372.466,0
+Taunsa,2023–2025,Random forest,Original,1046,15,10,22,9372.466,0
+Taunsa,2023–2025,XGBoost,Original,1042,19,7,25,9372.466,0
+Taunsa,2023–2025,Logistic regression,Original,1049,12,6,26,9372.466,0
+Taunsa,2023–2025,Decision tree,Original,1043,18,13,19,9372.466,0
+Taunsa,2023–2025,Random forest,14-day,1044,17,8,24,9372.466,0
+Taunsa,2023–2025,XGBoost,14-day,1043,18,8,24,9372.466,0
+Taunsa,2023–2025,Logistic regression,14-day,1047,14,8,24,9372.466,0
+Taunsa,2023–2025,Decision tree,14-day,1041,20,9,23,9372.466,0
+Taunsa,2023–2025,Random forest,14-day + upstream,1050,11,5,27,9372.466,0
+Taunsa,2023–2025,XGBoost,14-day + upstream,1055,6,8,24,9372.466,0
+Taunsa,2023–2025,Logistic regression,14-day + upstream,1051,10,5,27,9372.466,0
+Taunsa,2023–2025,Decision tree,14-day + upstream,1055,6,8,24,9372.466,0
+Guddu,2019,Persistence,Original,336,6,6,14,12940.96,-1
+Guddu,2019,Random forest,Original,340,2,9,11,12940.96,-1
+Guddu,2019,XGBoost,Original,341,1,9,11,12940.96,-1
+Guddu,2019,Logistic regression,Original,341,1,8,12,12940.96,-1
+Guddu,2019,Decision tree,Original,327,15,8,12,12940.96,-1
+Guddu,2019,Random forest,14-day,340,2,7,13,12940.96,-1
+Guddu,2019,XGBoost,14-day,341,1,9,11,12940.96,-1
+Guddu,2019,Logistic regression,14-day,337,5,7,13,12940.96,-1
+Guddu,2019,Decision tree,14-day,336,6,5,15,12940.96,-1
+Guddu,2019,Random forest,14-day + upstream,339,3,7,13,12940.96,-1
+Guddu,2019,XGBoost,14-day + upstream,341,1,9,11,12940.96,-1
+Guddu,2019,Logistic regression,14-day + upstream,337,5,6,14,12940.96,-1
+Guddu,2019,Decision tree,14-day + upstream,338,4,7,13,12940.96,-1
+Guddu,2020,Persistence,Original,357,3,3,0,13030.66,-1
+Guddu,2020,Random forest,Original,360,0,3,0,13030.66,-1
+Guddu,2020,XGBoost,Original,359,1,3,0,13030.66,-1
+Guddu,2020,Logistic regression,Original,358,2,1,2,13030.66,-1
+Guddu,2020,Decision tree,Original,358,2,3,0,13030.66,-1
+Guddu,2020,Random forest,14-day,359,1,3,0,13030.66,-1
+Guddu,2020,XGBoost,14-day,359,1,3,0,13030.66,-1
+Guddu,2020,Logistic regression,14-day,359,1,1,2,13030.66,-1
+Guddu,2020,Decision tree,14-day,357,3,3,0,13030.66,-1
+Guddu,2020,Random forest,14-day + upstream,360,0,3,0,13030.66,-1
+Guddu,2020,XGBoost,14-day + upstream,358,2,3,0,13030.66,-1
+Guddu,2020,Logistic regression,14-day + upstream,356,4,3,0,13030.66,-1
+Guddu,2020,Decision tree,14-day + upstream,357,3,3,0,13030.66,-1
+Guddu,2021,Persistence,Original,338,8,8,8,12688.669,-1
+Guddu,2021,Random forest,Original,340,6,9,7,12688.669,-1
+Guddu,2021,XGBoost,Original,340,6,8,8,12688.669,-1
+Guddu,2021,Logistic regression,Original,341,5,9,7,12688.669,-1
+Guddu,2021,Decision tree,Original,340,6,8,8,12688.669,-1
+Guddu,2021,Random forest,14-day,339,7,7,9,12688.669,-1
+Guddu,2021,XGBoost,14-day,339,7,9,7,12688.669,-1
+Guddu,2021,Logistic regression,14-day,341,5,8,8,12688.669,-1
+Guddu,2021,Decision tree,14-day,340,6,10,6,12688.669,-1
+Guddu,2021,Random forest,14-day + upstream,340,6,4,12,12688.669,-1
+Guddu,2021,XGBoost,14-day + upstream,342,4,4,12,12688.669,-1
+Guddu,2021,Logistic regression,14-day + upstream,344,2,5,11,12688.669,-1
+Guddu,2021,Decision tree,14-day + upstream,345,1,5,11,12688.669,-1
+Guddu,2022,Persistence,Original,345,7,7,3,12675.52,-1
+Guddu,2022,Random forest,Original,346,6,9,1,12675.52,-1
+Guddu,2022,XGBoost,Original,339,13,4,6,12675.52,-1
+Guddu,2022,Logistic regression,Original,320,32,3,7,12675.52,-1
+Guddu,2022,Decision tree,Original,349,3,10,0,12675.52,-1
+Guddu,2022,Random forest,14-day,350,2,10,0,12675.52,-1
+Guddu,2022,XGBoost,14-day,338,14,3,7,12675.52,-1
+Guddu,2022,Logistic regression,14-day,331,21,3,7,12675.52,-1
+Guddu,2022,Decision tree,14-day,349,3,10,0,12675.52,-1
+Guddu,2022,Random forest,14-day + upstream,346,6,3,7,12675.52,-1
+Guddu,2022,XGBoost,14-day + upstream,337,15,2,8,12675.52,-1
+Guddu,2022,Logistic regression,14-day + upstream,331,21,1,9,12675.52,-1
+Guddu,2022,Decision tree,14-day + upstream,350,2,5,5,12675.52,-1
+Guddu,2023–2025,Persistence,Original,1029,14,14,36,12617.27,0
+Guddu,2023–2025,Random forest,Original,1036,7,18,32,12617.27,0
+Guddu,2023–2025,XGBoost,Original,1033,10,18,32,12617.27,0
+Guddu,2023–2025,Logistic regression,Original,1036,7,20,30,12617.27,0
+Guddu,2023–2025,Decision tree,Original,1031,12,18,32,12617.27,0
+Guddu,2023–2025,Random forest,14-day,1028,15,21,29,12617.27,0
+Guddu,2023–2025,XGBoost,14-day,1033,10,18,32,12617.27,0
+Guddu,2023–2025,Logistic regression,14-day,1033,10,19,31,12617.27,0
+Guddu,2023–2025,Decision tree,14-day,1022,21,16,34,12617.27,0
+Guddu,2023–2025,Random forest,14-day + upstream,1039,4,28,22,12617.27,0
+Guddu,2023–2025,XGBoost,14-day + upstream,1039,4,27,23,12617.27,0
+Guddu,2023–2025,Logistic regression,14-day + upstream,1039,4,24,26,12617.27,0
+Guddu,2023–2025,Decision tree,14-day + upstream,1041,2,32,18,12617.27,0
+Sukkur,2019,Persistence,Original,338,6,6,12,12911.19,-1
+Sukkur,2019,Random forest,Original,342,2,8,10,12911.19,-1
+Sukkur,2019,XGBoost,Original,336,8,8,10,12911.19,-1
+Sukkur,2019,Logistic regression,Original,343,1,6,12,12911.19,-1
+Sukkur,2019,Decision tree,Original,330,14,5,13,12911.19,-1
+Sukkur,2019,Random forest,14-day,342,2,7,11,12911.19,-1
+Sukkur,2019,XGBoost,14-day,341,3,8,10,12911.19,-1
+Sukkur,2019,Logistic regression,14-day,337,7,6,12,12911.19,-1
+Sukkur,2019,Decision tree,14-day,330,14,5,13,12911.19,-1
+Sukkur,2019,Random forest,14-day + upstream,342,2,6,12,12911.19,-1
+Sukkur,2019,XGBoost,14-day + upstream,336,8,6,12,12911.19,-1
+Sukkur,2019,Logistic regression,14-day + upstream,336,8,4,14,12911.19,-1
+Sukkur,2019,Decision tree,14-day + upstream,330,14,3,15,12911.19,-1
+Sukkur,2020,Persistence,Original,357,3,3,0,12888.968,-1
+Sukkur,2020,Random forest,Original,360,0,3,0,12888.968,-1
+Sukkur,2020,XGBoost,Original,360,0,3,0,12888.968,-1
+Sukkur,2020,Logistic regression,Original,359,1,3,0,12888.968,-1
+Sukkur,2020,Decision tree,Original,360,0,3,0,12888.968,-1
+Sukkur,2020,Random forest,14-day,360,0,3,0,12888.968,-1
+Sukkur,2020,XGBoost,14-day,355,5,3,0,12888.968,-1
+Sukkur,2020,Logistic regression,14-day,358,2,3,0,12888.968,-1
+Sukkur,2020,Decision tree,14-day,354,6,3,0,12888.968,-1
+Sukkur,2020,Random forest,14-day + upstream,360,0,3,0,12888.968,-1
+Sukkur,2020,XGBoost,14-day + upstream,360,0,3,0,12888.968,-1
+Sukkur,2020,Logistic regression,14-day + upstream,356,4,1,2,12888.968,-1
+Sukkur,2020,Decision tree,14-day + upstream,351,9,3,0,12888.968,-1
+Sukkur,2021,Persistence,Original,339,7,7,9,12601.309,-1
+Sukkur,2021,Random forest,Original,340,6,9,7,12601.309,-1
+Sukkur,2021,XGBoost,Original,340,6,9,7,12601.309,-1
+Sukkur,2021,Logistic regression,Original,341,5,9,7,12601.309,-1
+Sukkur,2021,Decision tree,Original,340,6,9,7,12601.309,-1
+Sukkur,2021,Random forest,14-day,340,6,9,7,12601.309,-1
+Sukkur,2021,XGBoost,14-day,340,6,9,7,12601.309,-1
+Sukkur,2021,Logistic regression,14-day,341,5,9,7,12601.309,-1
+Sukkur,2021,Decision tree,14-day,340,6,10,6,12601.309,-1
+Sukkur,2021,Random forest,14-day + upstream,340,6,7,9,12601.309,-1
+Sukkur,2021,XGBoost,14-day + upstream,340,6,8,8,12601.309,-1
+Sukkur,2021,Logistic regression,14-day + upstream,343,3,7,9,12601.309,-1
+Sukkur,2021,Decision tree,14-day + upstream,340,6,7,9,12601.309,-1
+Sukkur,2022,Persistence,Original,346,7,7,2,12559.3,-1
+Sukkur,2022,Random forest,Original,350,3,8,1,12559.3,-1
+Sukkur,2022,XGBoost,Original,347,6,9,0,12559.3,-1
+Sukkur,2022,Logistic regression,Original,327,26,3,6,12559.3,-1
+Sukkur,2022,Decision tree,Original,350,3,9,0,12559.3,-1
+Sukkur,2022,Random forest,14-day,347,6,7,2,12559.3,-1
+Sukkur,2022,XGBoost,14-day,342,11,5,4,12559.3,-1
+Sukkur,2022,Logistic regression,14-day,320,33,3,6,12559.3,-1
+Sukkur,2022,Decision tree,14-day,350,3,8,1,12559.3,-1
+Sukkur,2022,Random forest,14-day + upstream,350,3,7,2,12559.3,-1
+Sukkur,2022,XGBoost,14-day + upstream,348,5,5,4,12559.3,-1
+Sukkur,2022,Logistic regression,14-day + upstream,328,25,1,8,12559.3,-1
+Sukkur,2022,Decision tree,14-day + upstream,350,3,8,1,12559.3,-1
+Sukkur,2023–2025,Persistence,Original,1024,16,16,37,12500.152,0
+Sukkur,2023–2025,Random forest,Original,1030,10,18,35,12500.152,0
+Sukkur,2023–2025,XGBoost,Original,1030,10,20,33,12500.152,0
+Sukkur,2023–2025,Logistic regression,Original,1033,7,20,33,12500.152,0
+Sukkur,2023–2025,Decision tree,Original,1025,15,19,34,12500.152,0
+Sukkur,2023–2025,Random forest,14-day,1025,15,18,35,12500.152,0
+Sukkur,2023–2025,XGBoost,14-day,1031,9,16,37,12500.152,0
+Sukkur,2023–2025,Logistic regression,14-day,1032,8,21,32,12500.152,0
+Sukkur,2023–2025,Decision tree,14-day,1031,9,20,33,12500.152,0
+Sukkur,2023–2025,Random forest,14-day + upstream,1026,14,14,39,12500.152,0
+Sukkur,2023–2025,XGBoost,14-day + upstream,1028,12,15,38,12500.152,0
+Sukkur,2023–2025,Logistic regression,14-day + upstream,1034,6,17,36,12500.152,1
+Sukkur,2023–2025,Decision tree,14-day + upstream,1020,20,12,41,12500.152,1
+Kotri,2019,Persistence,Original,333,6,6,17,12734.03,-1
+Kotri,2019,Random forest,Original,339,0,8,15,12734.03,-1
+Kotri,2019,XGBoost,Original,335,4,10,13,12734.03,-1
+Kotri,2019,Logistic regression,Original,335,4,10,13,12734.03,-1
+Kotri,2019,Decision tree,Original,325,14,7,16,12734.03,-1
+Kotri,2019,Random forest,14-day,336,3,5,18,12734.03,-1
+Kotri,2019,XGBoost,14-day,339,0,8,15,12734.03,-1
+Kotri,2019,Logistic regression,14-day,335,4,9,14,12734.03,-1
+Kotri,2019,Decision tree,14-day,325,14,7,16,12734.03,-1
+Kotri,2019,Random forest,14-day + upstream,339,0,7,16,12734.03,-1
+Kotri,2019,XGBoost,14-day + upstream,333,6,8,15,12734.03,-1
+Kotri,2019,Logistic regression,14-day + upstream,337,2,10,13,12734.03,-1
+Kotri,2019,Decision tree,14-day + upstream,332,7,6,17,12734.03,-1
+Kotri,2020,Persistence,Original,351,6,6,0,12822.3,-1
+Kotri,2020,Random forest,Original,355,2,6,0,12822.3,-1
+Kotri,2020,XGBoost,Original,357,0,6,0,12822.3,-1
+Kotri,2020,Logistic regression,Original,353,4,6,0,12822.3,-1
+Kotri,2020,Decision tree,Original,348,9,1,5,12822.3,-1
+Kotri,2020,Random forest,14-day,354,3,6,0,12822.3,-1
+Kotri,2020,XGBoost,14-day,353,4,6,0,12822.3,-1
+Kotri,2020,Logistic regression,14-day,353,4,6,0,12822.3,-1
+Kotri,2020,Decision tree,14-day,352,5,6,0,12822.3,-1
+Kotri,2020,Random forest,14-day + upstream,356,1,5,1,12822.3,-1
+Kotri,2020,XGBoost,14-day + upstream,356,1,5,1,12822.3,-1
+Kotri,2020,Logistic regression,14-day + upstream,355,2,3,3,12822.3,-1
+Kotri,2020,Decision tree,14-day + upstream,356,1,5,1,12822.3,-1
+Kotri,2021,Persistence,Original,339,8,8,7,12530.41,-1
+Kotri,2021,Random forest,Original,341,6,7,8,12530.41,-1
+Kotri,2021,XGBoost,Original,340,7,6,9,12530.41,-1
+Kotri,2021,Logistic regression,Original,342,5,7,8,12530.41,-1
+Kotri,2021,Decision tree,Original,341,6,8,7,12530.41,-1
+Kotri,2021,Random forest,14-day,341,6,7,8,12530.41,-1
+Kotri,2021,XGBoost,14-day,341,6,5,10,12530.41,-1
+Kotri,2021,Logistic regression,14-day,342,5,7,8,12530.41,-1
+Kotri,2021,Decision tree,14-day,341,6,9,6,12530.41,-1
+Kotri,2021,Random forest,14-day + upstream,343,4,5,10,12530.41,-1
+Kotri,2021,XGBoost,14-day + upstream,343,4,5,10,12530.41,-1
+Kotri,2021,Logistic regression,14-day + upstream,345,2,5,10,12530.41,-1
+Kotri,2021,Decision tree,14-day + upstream,344,3,3,12,12530.41,-1
+Kotri,2022,Persistence,Original,333,9,9,11,12501.59,-1
+Kotri,2022,Random forest,Original,332,10,11,9,12501.59,-1
+Kotri,2022,XGBoost,Original,330,12,9,11,12501.59,-1
+Kotri,2022,Logistic regression,Original,336,6,6,14,12501.59,-1
+Kotri,2022,Decision tree,Original,332,10,8,12,12501.59,-1
+Kotri,2022,Random forest,14-day,330,12,9,11,12501.59,-1
+Kotri,2022,XGBoost,14-day,327,15,9,11,12501.59,-1
+Kotri,2022,Logistic regression,14-day,327,15,4,16,12501.59,-1
+Kotri,2022,Decision tree,14-day,331,11,8,12,12501.59,-1
+Kotri,2022,Random forest,14-day + upstream,340,2,9,11,12501.59,-1
+Kotri,2022,XGBoost,14-day + upstream,341,1,8,12,12501.59,-1
+Kotri,2022,Logistic regression,14-day + upstream,333,9,5,15,12501.59,-1
+Kotri,2022,Decision tree,14-day + upstream,341,1,16,4,12501.59,-1
+Kotri,2023–2025,Persistence,Original,1027,15,15,36,12528.969,0
+Kotri,2023–2025,Random forest,Original,1030,12,17,34,12528.969,0
+Kotri,2023–2025,XGBoost,Original,1033,9,20,31,12528.969,0
+Kotri,2023–2025,Logistic regression,Original,1035,7,20,31,12528.969,0
+Kotri,2023–2025,Decision tree,Original,1029,13,17,34,12528.969,0
+Kotri,2023–2025,Random forest,14-day,1028,14,17,34,12528.969,0
+Kotri,2023–2025,XGBoost,14-day,1028,14,22,29,12528.969,0
+Kotri,2023–2025,Logistic regression,14-day,1035,7,19,32,12528.969,0
+Kotri,2023–2025,Decision tree,14-day,1034,8,19,32,12528.969,0
+Kotri,2023–2025,Random forest,14-day + upstream,1037,5,9,42,12528.969,0
+Kotri,2023–2025,XGBoost,14-day + upstream,1034,8,10,41,12528.969,0
+Kotri,2023–2025,Logistic regression,14-day + upstream,1033,9,13,38,12528.969,0
+Kotri,2023–2025,Decision tree,14-day + upstream,1029,13,12,39,12528.969,0

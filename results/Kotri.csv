@@ -1,0 +1,24 @@
+Report date,PDMA level,Cusecs,Gauge m³/s,Simulated m³/s,Simulated class,Input date,Logistic + upstream,Original forest,Cutoff,PDF,Site
+2025-08-30,Low,262700,7438.84,12216.99,Other,2025-08-27,Other,Other,12528.97,https://pdma.gos.pk/Documents/Monsoon/Monsoon_2025/Alerts_%26_Advisories/Weather_Alert%20Dated%2030-08-2025.pdf,Kotri
+2025-08-31,Low,273800,7753.15,14995.85,High,2025-08-28,Other,Other,12528.97,https://pdma.gos.pk/Documents/Monsoon/Monsoon_2025/Alerts_%26_Advisories/Weather_Alert%20Dated%2031-08-2025.pdf,Kotri
+2025-09-01,Low,273800,7753.15,17178.09,High,2025-08-29,High,Other,12528.97,https://pdma.gos.pk/Documents/Monsoon/Monsoon_2025/Alerts_%26_Advisories/Weather_Alert%20Dated%2001-09-2025.pdf,Kotri
+2025-09-03,Low,266800,7554.93,15416.01,High,2025-08-31,High,Other,12528.97,https://pdma.gos.pk/Documents/Monsoon/Monsoon_2025/Alerts_%26_Advisories/Weather_Alert%20Dated%2003-09-2025.pdf,Kotri
+2025-09-04,Low,248700,7042.4,14027.13,High,2025-09-01,High,High,12528.97,https://pdma.gos.pk/Documents/Monsoon/Monsoon_2025/Alerts_%26_Advisories/Weather_Alert%20Dated%2004-09-2025.pdf,Kotri
+2025-09-05,Low,238700,6759.23,13211.95,High,2025-09-02,High,High,12528.97,https://pdma.gos.pk/Documents/Monsoon/Monsoon_2025/Alerts_%26_Advisories/Weather_Alert%20Dated%2005-09-2025.pdf,Kotri
+2025-09-06,Low,237900,6736.58,13030.66,High,2025-09-03,Other,High,12528.97,https://pdma.gos.pk/Documents/Monsoon/Monsoon_2025/Alerts_%26_Advisories/Weather_Alert%20Dated%2006-09-2025.pdf,Kotri
+2025-09-07,Low,244300,6917.81,13488.63,High,2025-09-04,Other,Other,12528.97,https://pdma.gos.pk/Documents/Monsoon/Monsoon_2025/Alerts_%26_Advisories/Weather_Alert%20Dated%2007-09-2025.pdf,Kotri
+2025-09-08,Low,236100,6685.61,14386.99,High,2025-09-05,Other,Other,12528.97,https://pdma.gos.pk/Documents/Monsoon/Monsoon_2025/Alerts_%26_Advisories/Weather_Alert%20Dated%2008-09-2025.pdf,Kotri
+2025-09-09,Low,233800,6620.48,14961.36,High,2025-09-06,High,Other,12528.97,https://pdma.gos.pk/Documents/Monsoon/Monsoon_2025/Alerts_%26_Advisories/Weather_Alert%20Dated%2009-09-2025.pdf,Kotri
+2025-09-10,Unstated,253100,7166.99,14961.36,High,2025-09-07,High,High,12528.97,https://pdma.gos.pk/Documents/Monsoon/Monsoon_2025/Alerts_%26_Advisories/Weather_Alert%20Dated%2010-09-2025.pdf,Kotri
+2025-09-11,Unstated,257800,7300.08,14553.6,High,2025-09-08,High,High,12528.97,https://pdma.gos.pk/Documents/Monsoon/Monsoon_2025/Alerts_%26_Advisories/Weather_Alert%20Dated%2011-09-2025.pdf,Kotri
+2025-09-12,Low,269084,7619.61,14255.07,High,2025-09-09,High,High,12528.97,https://pdma.gos.pk/Documents/Monsoon/Monsoon_2025/Alerts_%26_Advisories/Weather_Alert%20Dated%2012-09-2025.pdf,Kotri
+2025-09-13,Low,262509,7433.43,13426.64,High,2025-09-10,High,High,12528.97,https://pdma.gos.pk/Documents/Monsoon/Monsoon_2025/Alerts_%26_Advisories/Weather_Alert%20Dated%2013-09-2025.pdf,Kotri
+2025-09-14,Low,274129,7762.47,12675.52,High,2025-09-11,Other,High,12528.97,https://pdma.gos.pk/Documents/Monsoon/Monsoon_2025/Alerts_%26_Advisories/Weather_Alert%20Dated%2014-09-2025.pdf,Kotri
+2025-09-15,Low,278786,7894.34,12077.13,Other,2025-09-12,Other,High,12528.97,https://pdma.gos.pk/Documents/Monsoon/Monsoon_2025/Alerts_%26_Advisories/Weather_Alert%20Dated%2015-09-2025.pdf,Kotri
+2025-09-16,Low,293017,8297.32,11560.13,Other,2025-09-13,Other,Other,12528.97,https://pdma.gos.pk/Documents/Monsoon/Monsoon_2025/Alerts_%26_Advisories/Weather_Alert%20Dated%2016-09-2025.pdf,Kotri
+2025-09-17,Medium,300853,8519.21,11141.94,Other,2025-09-14,Other,Other,12528.97,https://pdma.gos.pk/Documents/Monsoon/Monsoon_2025/Alerts_%26_Advisories/Weather_Alert%20Dated%2017-09-2025.pdf,Kotri
+2025-09-18,Low,306053,8666.46,10788.47,Other,2025-09-15,Other,Other,12528.97,https://pdma.gos.pk/Documents/Monsoon/Monsoon_2025/Alerts_%26_Advisories/Weather_Alert%20Dated%2018-09-2025.pdf,Kotri
+2025-09-19,Low,315800,8942.46,10470.29,Other,2025-09-16,Other,Other,12528.97,https://pdma.gos.pk/Documents/Monsoon/Monsoon_2025/Alerts_%26_Advisories/Weather_Alert%20Dated%2019-09-2025.pdf,Kotri
+2025-09-20,Medium,341595,9672.89,10161.49,Other,2025-09-17,Other,Other,12528.97,https://pdma.gos.pk/Documents/Monsoon/Monsoon_2025/Alerts_%26_Advisories/Weather_Alert%20Dated%2020-09-2025.pdf,Kotri
+2025-09-21,Medium,360752,10215.36,9884.53,Other,2025-09-18,Other,Other,12528.97,https://pdma.gos.pk/Documents/Monsoon/Monsoon_2025/Alerts_%26_Advisories/Weather_Alert%20Dated%2021-09-2025.pdf,Kotri
+2025-09-28,Medium,406615,11514.05,8259.38,Other,2025-09-25,Other,Other,12528.97,https://pdma.gos.pk/Documents/Monsoon/Monsoon_2025/Alerts_%26_Advisories/Weather_Alert%20Dated%2028-09-2025.pdf,Kotri

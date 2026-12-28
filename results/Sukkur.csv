@@ -1,0 +1,24 @@
+Report date,PDMA level,Cusecs,Gauge m³/s,Simulated m³/s,Simulated class,Input date,Logistic + upstream,Original forest,Cutoff,PDF,Site
+2025-08-30,Low,315200,8925.47,16518.62,High,2025-08-27,Other,Other,12500.15,https://pdma.gos.pk/Documents/Monsoon/Monsoon_2025/Alerts_%26_Advisories/Weather_Alert%20Dated%2030-08-2025.pdf,Sukkur
+2025-08-31,Low,303500,8594.16,17781.8,High,2025-08-28,High,Other,12500.15,https://pdma.gos.pk/Documents/Monsoon/Monsoon_2025/Alerts_%26_Advisories/Weather_Alert%20Dated%2031-08-2025.pdf,Sukkur
+2025-09-01,Low,285500,8084.46,16556.7,High,2025-08-29,High,Other,12500.15,https://pdma.gos.pk/Documents/Monsoon/Monsoon_2025/Alerts_%26_Advisories/Weather_Alert%20Dated%2001-09-2025.pdf,Sukkur
+2025-09-03,Low,300600,8512.04,13676.29,High,2025-08-31,High,High,12500.15,https://pdma.gos.pk/Documents/Monsoon/Monsoon_2025/Alerts_%26_Advisories/Weather_Alert%20Dated%2003-09-2025.pdf,Sukkur
+2025-09-04,Low,330800,9367.21,13151.25,High,2025-09-01,Other,High,12500.15,https://pdma.gos.pk/Documents/Monsoon/Monsoon_2025/Alerts_%26_Advisories/Weather_Alert%20Dated%2004-09-2025.pdf,Sukkur
+2025-09-05,Low,331200,9378.54,13211.95,High,2025-09-02,Other,High,12500.15,https://pdma.gos.pk/Documents/Monsoon/Monsoon_2025/Alerts_%26_Advisories/Weather_Alert%20Dated%2005-09-2025.pdf,Sukkur
+2025-09-06,Low,329600,9333.23,13930.57,High,2025-09-03,Other,High,12500.15,https://pdma.gos.pk/Documents/Monsoon/Monsoon_2025/Alerts_%26_Advisories/Weather_Alert%20Dated%2006-09-2025.pdf,Sukkur
+2025-09-07,Low,324000,9174.66,14858.36,High,2025-09-04,High,Other,12500.15,https://pdma.gos.pk/Documents/Monsoon/Monsoon_2025/Alerts_%26_Advisories/Weather_Alert%20Dated%2007-09-2025.pdf,Sukkur
+2025-09-08,Low,340800,9650.38,14858.36,High,2025-09-05,High,Other,12500.15,https://pdma.gos.pk/Documents/Monsoon/Monsoon_2025/Alerts_%26_Advisories/Weather_Alert%20Dated%2008-09-2025.pdf,Sukkur
+2025-09-09,Low,374800,10613.15,14091.89,High,2025-09-06,High,High,12500.15,https://pdma.gos.pk/Documents/Monsoon/Monsoon_2025/Alerts_%26_Advisories/Weather_Alert%20Dated%2009-09-2025.pdf,Sukkur
+2025-09-10,Unstated,400400,11338.07,13364.95,High,2025-09-07,High,High,12500.15,https://pdma.gos.pk/Documents/Monsoon/Monsoon_2025/Alerts_%26_Advisories/Weather_Alert%20Dated%2010-09-2025.pdf,Sukkur
+2025-09-11,Unstated,441000,12487.73,12911.19,High,2025-09-08,High,High,12500.15,https://pdma.gos.pk/Documents/Monsoon/Monsoon_2025/Alerts_%26_Advisories/Weather_Alert%20Dated%2011-09-2025.pdf,Sukkur
+2025-09-12,Medium,491760,13925.09,12588.25,High,2025-09-09,Other,High,12500.15,https://pdma.gos.pk/Documents/Monsoon/Monsoon_2025/Alerts_%26_Advisories/Weather_Alert%20Dated%2012-09-2025.pdf,Sukkur
+2025-09-13,Medium,470580,13325.34,12216.99,Other,2025-09-10,Other,Other,12500.15,https://pdma.gos.pk/Documents/Monsoon/Monsoon_2025/Alerts_%26_Advisories/Weather_Alert%20Dated%2013-09-2025.pdf,Sukkur
+2025-09-14,Medium,488820,13841.84,11802.21,Other,2025-09-11,Other,Other,12500.15,https://pdma.gos.pk/Documents/Monsoon/Monsoon_2025/Alerts_%26_Advisories/Weather_Alert%20Dated%2014-09-2025.pdf,Sukkur
+2025-09-15,Medium,538916,15260.4,11375.28,Other,2025-09-12,Other,Other,12500.15,https://pdma.gos.pk/Documents/Monsoon/Monsoon_2025/Alerts_%26_Advisories/Weather_Alert%20Dated%2015-09-2025.pdf,Sukkur
+2025-09-16,High,571800,16191.57,11014.39,Other,2025-09-13,Other,Other,12500.15,https://pdma.gos.pk/Documents/Monsoon/Monsoon_2025/Alerts_%26_Advisories/Weather_Alert%20Dated%2016-09-2025.pdf,Sukkur
+2025-09-17,High,571800,16191.57,10689.54,Other,2025-09-14,Other,Other,12500.15,https://pdma.gos.pk/Documents/Monsoon/Monsoon_2025/Alerts_%26_Advisories/Weather_Alert%20Dated%2017-09-2025.pdf,Sukkur
+2025-09-18,High,562175,15919.02,10398.21,Other,2025-09-15,Other,Other,12500.15,https://pdma.gos.pk/Documents/Monsoon/Monsoon_2025/Alerts_%26_Advisories/Weather_Alert%20Dated%2018-09-2025.pdf,Sukkur
+2025-09-19,Medium,491850,13927.64,10091.53,Other,2025-09-16,Other,Other,12500.15,https://pdma.gos.pk/Documents/Monsoon/Monsoon_2025/Alerts_%26_Advisories/Weather_Alert%20Dated%2019-09-2025.pdf,Sukkur
+2025-09-20,Medium,420470,11906.38,9816.48,Other,2025-09-17,Other,Other,12500.15,https://pdma.gos.pk/Documents/Monsoon/Monsoon_2025/Alerts_%26_Advisories/Weather_Alert%20Dated%2020-09-2025.pdf,Sukkur
+2025-09-21,Low,351953,9966.2,9570.94,Other,2025-09-18,Other,Other,12500.15,https://pdma.gos.pk/Documents/Monsoon/Monsoon_2025/Alerts_%26_Advisories/Weather_Alert%20Dated%2021-09-2025.pdf,Sukkur
+2025-09-28,Normal,133070,3768.12,8015.78,Other,2025-09-25,Other,Other,12500.15,https://pdma.gos.pk/Documents/Monsoon/Monsoon_2025/Alerts_%26_Advisories/Weather_Alert%20Dated%2028-09-2025.pdf,Sukkur

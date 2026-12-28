@@ -1,0 +1,24 @@
+Report date,PDMA level,Cusecs,Gauge m³/s,Simulated m³/s,Simulated class,Input date,Logistic + upstream,Original forest,Cutoff,PDF,Site
+2025-08-30,Medium,389300,11023.75,17822.79,High,2025-08-27,Other,Other,12617.27,https://pdma.gos.pk/Documents/Monsoon/Monsoon_2025/Alerts_%26_Advisories/Weather_Alert%20Dated%2030-08-2025.pdf,Guddu
+2025-08-31,Low,322800,9140.68,17417.08,High,2025-08-28,Other,Other,12617.27,https://pdma.gos.pk/Documents/Monsoon/Monsoon_2025/Alerts_%26_Advisories/Weather_Alert%20Dated%2031-08-2025.pdf,Guddu
+2025-09-01,Low,318200,9010.42,15630.47,High,2025-08-29,Other,Other,12617.27,https://pdma.gos.pk/Documents/Monsoon/Monsoon_2025/Alerts_%26_Advisories/Weather_Alert%20Dated%2001-09-2025.pdf,Guddu
+2025-09-03,Medium,369600,10465.91,13395.76,High,2025-08-31,Other,High,12617.27,https://pdma.gos.pk/Documents/Monsoon/Monsoon_2025/Alerts_%26_Advisories/Weather_Alert%20Dated%2003-09-2025.pdf,Guddu
+2025-09-04,Low,337800,9565.43,13151.25,High,2025-09-01,Other,High,12617.27,https://pdma.gos.pk/Documents/Monsoon/Monsoon_2025/Alerts_%26_Advisories/Weather_Alert%20Dated%2004-09-2025.pdf,Guddu
+2025-09-05,Low,359600,10182.74,13550.89,High,2025-09-02,Other,High,12617.27,https://pdma.gos.pk/Documents/Monsoon/Monsoon_2025/Alerts_%26_Advisories/Weather_Alert%20Dated%2005-09-2025.pdf,Guddu
+2025-09-06,Low,361000,10222.38,14553.6,High,2025-09-03,Other,Other,12617.27,https://pdma.gos.pk/Documents/Monsoon/Monsoon_2025/Alerts_%26_Advisories/Weather_Alert%20Dated%2006-09-2025.pdf,Guddu
+2025-09-07,Medium,390700,11063.39,15099.8,High,2025-09-04,Other,Other,12617.27,https://pdma.gos.pk/Documents/Monsoon/Monsoon_2025/Alerts_%26_Advisories/Weather_Alert%20Dated%2007-09-2025.pdf,Guddu
+2025-09-08,Medium,401600,11372.05,14520.12,High,2025-09-05,Other,Other,12617.27,https://pdma.gos.pk/Documents/Monsoon/Monsoon_2025/Alerts_%26_Advisories/Weather_Alert%20Dated%2008-09-2025.pdf,Guddu
+2025-09-09,Medium,443500,12558.52,13676.29,High,2025-09-06,Other,High,12617.27,https://pdma.gos.pk/Documents/Monsoon/Monsoon_2025/Alerts_%26_Advisories/Weather_Alert%20Dated%2009-09-2025.pdf,Guddu
+2025-09-10,Unstated,502800,14237.71,13121.0,High,2025-09-07,Other,High,12617.27,https://pdma.gos.pk/Documents/Monsoon/Monsoon_2025/Alerts_%26_Advisories/Weather_Alert%20Dated%2010-09-2025.pdf,Guddu
+2025-09-11,Unstated,502900,14240.54,12792.81,High,2025-09-08,Other,High,12617.27,https://pdma.gos.pk/Documents/Monsoon/Monsoon_2025/Alerts_%26_Advisories/Weather_Alert%20Dated%2011-09-2025.pdf,Guddu
+2025-09-12,Medium,512662,14516.97,12444.14,Other,2025-09-09,Other,Other,12617.27,https://pdma.gos.pk/Documents/Monsoon/Monsoon_2025/Alerts_%26_Advisories/Weather_Alert%20Dated%2012-09-2025.pdf,Guddu
+2025-09-13,High,544658,15423.0,12049.36,Other,2025-09-10,Other,Other,12617.27,https://pdma.gos.pk/Documents/Monsoon/Monsoon_2025/Alerts_%26_Advisories/Weather_Alert%20Dated%2013-09-2025.pdf,Guddu
+2025-09-14,High,612269,17337.53,11613.49,Other,2025-09-11,Other,Other,12617.27,https://pdma.gos.pk/Documents/Monsoon/Monsoon_2025/Alerts_%26_Advisories/Weather_Alert%20Dated%2014-09-2025.pdf,Guddu
+2025-09-15,High,635759,18002.69,11219.19,Other,2025-09-12,Other,Other,12617.27,https://pdma.gos.pk/Documents/Monsoon/Monsoon_2025/Alerts_%26_Advisories/Weather_Alert%20Dated%2015-09-2025.pdf,Guddu
+2025-09-16,High,611051,17303.04,10888.31,Other,2025-09-13,Other,Other,12617.27,https://pdma.gos.pk/Documents/Monsoon/Monsoon_2025/Alerts_%26_Advisories/Weather_Alert%20Dated%2016-09-2025.pdf,Guddu
+2025-09-17,High,581086,16454.52,10591.54,Other,2025-09-14,Other,Other,12617.27,https://pdma.gos.pk/Documents/Monsoon/Monsoon_2025/Alerts_%26_Advisories/Weather_Alert%20Dated%2017-09-2025.pdf,Guddu
+2025-09-18,Medium,503794,14265.86,10279.17,Other,2025-09-15,Other,Other,12617.27,https://pdma.gos.pk/Documents/Monsoon/Monsoon_2025/Alerts_%26_Advisories/Weather_Alert%20Dated%2018-09-2025.pdf,Guddu
+2025-09-19,Medium,426847,12086.96,9999.0,Other,2025-09-16,Other,Other,12617.27,https://pdma.gos.pk/Documents/Monsoon/Monsoon_2025/Alerts_%26_Advisories/Weather_Alert%20Dated%2019-09-2025.pdf,Guddu
+2025-09-20,Low,319180,9038.17,9726.47,Other,2025-09-17,Other,Other,12617.27,https://pdma.gos.pk/Documents/Monsoon/Monsoon_2025/Alerts_%26_Advisories/Weather_Alert%20Dated%2020-09-2025.pdf,Guddu
+2025-09-21,Low,273651,7748.93,9526.96,Other,2025-09-18,Other,Other,12617.27,https://pdma.gos.pk/Documents/Monsoon/Monsoon_2025/Alerts_%26_Advisories/Weather_Alert%20Dated%2021-09-2025.pdf,Guddu
+2025-09-28,Normal,160175,4535.65,7942.28,Other,2025-09-25,Other,Other,12617.27,https://pdma.gos.pk/Documents/Monsoon/Monsoon_2025/Alerts_%26_Advisories/Weather_Alert%20Dated%2028-09-2025.pdf,Guddu
